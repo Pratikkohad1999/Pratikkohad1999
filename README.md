@@ -117,25 +117,33 @@ Here are some areas where I build practical projects:
 Check out my repositories for project code and documentation!
 
 ---
+## 📊 GitHub Statistics
 
-📈 GitHub Statistics
-
-
-
-
-
-🔥 GitHub Contribution Streak
-
-
-
-📊 My GitHub Contribution Activity
-
-
-
-🐍 Watch My Contributions Come Alive!
-
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Pratikkohad1999&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="180" alt="GitHub Stats"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pratikkohad1999&layout=compact&theme=tokyonight&hide_border=true" height="180" alt="Top Languages"/>
+</p>
 
 ---
+
+## 🔥 GitHub Contribution Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Pratikkohad1999&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak"/>
+</p>
+
+---
+
+## 📈 Contribution Activity Graph
+
+<p align="center">
+  <a href="https://github.com/Pratikkohad1999">
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=Pratikkohad1999&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution Activity Graph"/>
+  </a>
+</p>
+
+---
+
 
 ## 📅 My Commitment to Consistency
 
