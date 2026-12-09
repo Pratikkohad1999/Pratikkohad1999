@@ -123,6 +123,15 @@ Check out my repositories for project code and documentation!
 
 ---
 
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-stats-extended.vercel.app/api?username=Pratikkohad1999&show_icons=true&theme=tokyonight&hide_border=true" height="180" />
+
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Pratikkohad1999&layout=compact&theme=tokyonight&hide_border=true" height="180" />
+</p>
+
+
 ## 🔥 GitHub Contribution Streak
 
 <p align="center">
@@ -133,6 +142,16 @@ Check out my repositories for project code and documentation!
 </p>
 
 ---
+
+## 📈 GitHub Contribution Activity
+
+<p align="center">
+  <img
+    src="https://ghchart.rshah.org/409ba5/Pratikkohad1999"
+    alt="Pratik's GitHub Contribution Graph"
+    width="100%"
+  />
+</p>
 
 
 
