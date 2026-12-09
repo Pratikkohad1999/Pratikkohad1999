@@ -120,20 +120,6 @@ Check out my repositories for project code and documentation!
 
 ---
 
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=Pratikkohad1999&show_icons=true&theme=tokyonight"
-    height="180"
-    alt="GitHub Stats"
-  />
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pratikkohad1999&layout=compact&theme=tokyonight"
-    height="180"
-    alt="Top Languages"
-  />
-</p>
 
 ---
 
@@ -148,15 +134,7 @@ Check out my repositories for project code and documentation!
 
 ---
 
-## 📈 Contribution Activity Graph
 
-<p align="center">
-  <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=Pratikkohad1999&theme=tokyo-night"
-    width="100%"
-    alt="Contribution Activity Graph"
-  />
-</p>
 
 
 
