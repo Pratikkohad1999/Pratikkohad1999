@@ -119,11 +119,20 @@ Here are some areas where I build practical projects:
 Check out my repositories for project code and documentation!
 
 ---
+
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Pratikkohad1999&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="180" alt="GitHub Stats"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pratikkohad1999&layout=compact&theme=tokyonight&hide_border=true" height="180" alt="Top Languages"/>
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=Pratikkohad1999&show_icons=true&theme=tokyonight"
+    height="180"
+    alt="GitHub Stats"
+  />
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pratikkohad1999&layout=compact&theme=tokyonight"
+    height="180"
+    alt="Top Languages"
+  />
 </p>
 
 ---
@@ -131,7 +140,10 @@ Check out my repositories for project code and documentation!
 ## 🔥 GitHub Contribution Streak
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Pratikkohad1999&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak"/>
+  <img
+    src="https://streak-stats.demolab.com?user=Pratikkohad1999&theme=tokyonight&timezone=Asia%2FKolkata"
+    alt="GitHub Streak"
+  />
 </p>
 
 ---
@@ -139,10 +151,13 @@ Check out my repositories for project code and documentation!
 ## 📈 Contribution Activity Graph
 
 <p align="center">
-  <a href="https://github.com/Pratikkohad1999">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=Pratikkohad1999&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution Activity Graph"/>
-  </a>
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=Pratikkohad1999&theme=tokyo-night"
+    width="100%"
+    alt="Contribution Activity Graph"
+  />
 </p>
+
 
 
 ---
