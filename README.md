@@ -84,8 +84,9 @@ I enjoy working with Data Analytics, Business Intelligence, Machine Learning, Ar
 ## 🧰 Technologies & Tools
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,cpp,mysql,postgres,git,github,linux,docker,kubernetes,ansible,terraform,aws,gcp,azure,Apache hadoop,html,css,javascript,bootstrap," />
+  <img src="https://skillicons.dev/icons?i=python,cpp,mysql,postgres,git,github,linux,docker,kubernetes,ansible,terraform,aws,gcp,azure,hadoop,html,css,javascript,bootstrap,javascript,java,Powerbi,tableau," />
 </p>
+
 ---
 
 ## 🏆 Certifications & Achievements
@@ -137,58 +138,12 @@ Check out my repositories for project code and documentation!
 
 ## 📈 Contribution Activity Graph
 
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Pratikkohad1999 - GitHub Activity Graph</title>
-  <style>
-    body {
-      margin: 0;
-      padding: 20px;
-      background-color: #1a1b26; /* Matches the Tokyo Night theme */
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      min-height: 100vh;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-    }
+<p align="center">
+  <a href="https://github.com/Pratikkohad1999">
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=Pratikkohad1999&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution Activity Graph"/>
+  </a>
+</p>
 
-    .graph-container {
-      width: 100%;
-      max-width: 900px;
-      text-align: center;
-      border-radius: 12px;
-      overflow: hidden;
-      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
-      transition: transform 0.2s ease-in-out;
-    }
-
-    .graph-container:hover {
-      transform: translateY(-4px);
-    }
-
-    .graph-container img {
-      width: 100%;
-      height: auto;
-      display: block;
-    }
-  </style>
-</head>
-<body>
-
-  <div class="graph-container">
-    <a href="https://github.com" target="_blank" rel="noopener noreferrer">
-      <img 
-        src="https://workers.dev" 
-        alt="Contribution Activity Graph" 
-      />
-    </a>
-  </div>
-
-</body>
-</html>
 
 ---
 
