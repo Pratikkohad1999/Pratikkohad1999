@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Pratik Kohad!
+# 👋 Hi, I'm Praatik Kohadd!
 
 ### 🚀 Data Analyst | Aspiring Data Scientist | AI,ML & Cloud Enthusiast | Quantum Computing Enthusiast | AIOPS
 
