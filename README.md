@@ -121,11 +121,11 @@ Check out my repositories for project code and documentation!
 ---
 --- 
 
-![snake gif](https://github.com/aprajita-99/aprajita-99/blob/output/github-snake-dark.svg)
+![snake gif](https://github.com/pratikkohad1999/pratikkohad1999/blob/output/github-snake-dark.svg)
 
 <hr style="height:3px; border:none; background-color:white; margin:20px 0;">
  
-<h2>Some Tools and Languages I Have Learned and used</h2>
+<h2>Tools and Technologies Learned and implemented on my projects</h2>
 <p align="left">
 <p align="center">
   <!-- Editors & Languages -->
