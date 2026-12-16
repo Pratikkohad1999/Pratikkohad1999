@@ -253,9 +253,9 @@ Feel free to explore my repositories, share ideas and collaborate!
 
 <p align="center">
   <b>Thanks for visiting my profile! Happy Coding! 🎉</b>
-
-  <div align="center">
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=130&section=footer&text=Thanks%20for%20visiting!%20⭐%20Star%20my%20profile!%20if%20you%20find%20them%20useful!%20Happy%20Coding 🎉&fontSize=16&fontColor=aad4f5&fontAlignY=65&animation=twinkling"/>
-</div>
 </p>
+
+<div align="center">
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=130&section=footer&text=Thanks%20for%20visiting!%20⭐%20Star%20my%20repos%20if%20you%20find%20them%20useful&fontSize=16&fontColor=aad4f5&fontAlignY=65&animation=twinkling"/>
+</div>
 
