@@ -280,7 +280,7 @@ I believe consistency is the key to growth.
 
 I'm always interested in connecting with developers, data professionals, AI enthusiasts and technology communities.
 
-- 💼 GitHub: [@Pratikkohad1999](https://github.com/Pratikkohad1999)
+- 💼 [![GitHub](https://img.shields.io/badge/GitHub-Pratikkohad1999-181717?style=for-the-badge&logo=github)](https://github.com/Pratikkohad1999)
 - 🔗 LinkedIn: [@pratik-kohad-🇮🇳-ab865719a](linkedin.com/in/pratik-kohad-🇮🇳-ab865719a/)
 
 Feel free to explore my repositories, share ideas and collaborate!
