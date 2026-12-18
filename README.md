@@ -211,7 +211,16 @@ Check out my repositories for project code and documentation!
 <hr style="height:3px; border:none; background-color:white; margin:20px 0;">
 
 ---
+## 📈 GitHub Contribution Activity
 
+<p align="center">
+
+![snake gif](https://github.com/pratikkohad1999/pratikkohad1999/blob/output/github-snake-dark.svg)
+
+
+</p>
+
+---
 ## 📊 GitHub Statistics
 
 <p align="center">
@@ -228,18 +237,6 @@ Check out my repositories for project code and documentation!
 </p>
 
 ---
-
-## 📈 GitHub Contribution Activity
-
-<p align="center">
-
-![snake gif](https://github.com/pratikkohad1999/pratikkohad1999/blob/output/github-snake-dark.svg)
-
---- 
-</p>
-
-
-
 
 
 ---
