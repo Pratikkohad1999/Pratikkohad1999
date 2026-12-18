@@ -232,16 +232,15 @@ Check out my repositories for project code and documentation!
 
 ## 🔥 GitHub Contribution Streak
 
+## 📊 GitHub Statistics
+
 <p align="center">
- 
-![GitHub Streak](https://streak-stats.demolab.com/?user=Pratikkohad1999&theme=dark)](https://git.io/streak-stats)
- 
+  <img src="https://streak-stats.demolab.com/?user=Pratikkohad1999&theme=dark" alt="GitHub Streak"/>
 </p>
 
 ---
 
 
----
 
 
 ## 📅 My Commitment to Consistency
