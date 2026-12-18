@@ -232,8 +232,6 @@ Check out my repositories for project code and documentation!
 
 ## 🔥 GitHub Contribution Streak
 
-## 📊 GitHub Statistics
-
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=Pratikkohad1999&theme=dark" alt="GitHub Streak"/>
 </p>
