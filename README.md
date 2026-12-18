@@ -223,12 +223,11 @@ Check out my repositories for project code and documentation!
 
 ## 🔥 GitHub Contribution Streak
 
-<p align="center">
-  <img
-    src="https://streak-stats.demolab.com?user=Pratikkohad1999&theme=tokyonight&timezone=Asia%2FKolkata"
-    alt="GitHub Streak"
-  />
-</p>
+
+## 🔥 GitHub Streak
+
+[![GitHub Streak](https://streak-stats.demolab.com/?user=Pratikkohad1999&theme=dark)](https://git.io/streak-stats)
+
 
 ---
 
