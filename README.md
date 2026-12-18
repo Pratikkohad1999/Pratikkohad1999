@@ -164,9 +164,9 @@ Here are some areas where I build practical projects:
 Check out my repositories for project code and documentation!
 
 ---
---- 
 
-![snake gif](https://github.com/pratikkohad1999/pratikkohad1999/blob/output/github-snake-dark.svg)
+---
+
 
 <hr style="height:3px; border:none; background-color:white; margin:20px 0;">
  
@@ -223,22 +223,19 @@ Check out my repositories for project code and documentation!
 
 ## 🔥 GitHub Contribution Streak
 
-
-## 🔥 GitHub Streak
-
+<p align="center">
 [![GitHub Streak](https://streak-stats.demolab.com/?user=Pratikkohad1999&theme=dark)](https://git.io/streak-stats)
-
+</p>
 
 ---
 
 ## 📈 GitHub Contribution Activity
 
 <p align="center">
-  <img
-    src="https://ghchart.rshah.org/409ba5/Pratikkohad1999"
-    alt="Pratik's GitHub Contribution Graph"
-    width="100%"
-  />
+
+![snake gif](https://github.com/pratikkohad1999/pratikkohad1999/blob/output/github-snake-dark.svg)
+
+--- 
 </p>
 
 
